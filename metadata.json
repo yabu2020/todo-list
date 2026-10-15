@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix NIB Bank Personal Daily Todo OS",
+  "description": "NIB International Bank employee self-directed daily goal and routine todo list system, formatted with official NIB corporate colors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
